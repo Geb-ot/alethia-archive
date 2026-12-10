@@ -1,41 +1,190 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2775.1">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALETHEIA ARCHIVE</title>
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --surface: #141416;
+      --border: #26262a;
+      --text: #e8e8ec;
+      --muted: #84848e;
+      --tag-bg: #1f242d;
+      --tag-text: #9ec5f8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      line-height: 1.5;
+      padding: 2.5rem 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+      gap: 1rem;
+    }
+
+    h1 { font-size: 1.1rem; letter-spacing: 0.15em; }
+    .subtitle { color: var(--muted); font-size: 0.85rem; }
+
+    nav {
+      display: flex;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    button.filter {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      padding: 0.35rem 0.75rem;
+      cursor: pointer;
+    }
+
+    button.filter:hover,
+    button.filter.active {
+      border-color: var(--text);
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1rem;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 0.85rem;
+      border: 1px solid var(--border);
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 0.75rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 3px;
+    }
+
+    .date { color: var(--muted); font-size: 0.75rem; }
+    .card h2 { font-size: 0.95rem; margin-bottom: 0.35rem; }
+    .card p { font-size: 0.82rem; color: #b8b8c2; }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.75rem;
+    }
   </style>
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Alethia Archive&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
-<p class="p1"><span class="Apple-converted-space">      </span>background-color: #0e0e0e;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>color: #e5e5e5;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>font-family: monospace;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>height: 100vh;</p>
-<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;ALETHIA ARCHIVE&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Work in progress. Building the space.&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+
+  <header>
+    <div>
+      <h1>ALETHEIA ARCHIVE</h1>
+      <p class="subtitle">collective visual log // art &amp; fragments</p>
+    </div>
+    <span class="subtitle">est. 2026</span>
+  </header>
+
+  <nav id="filters">
+    <button class="filter active" data-author="all">ALL</button>
+  </nav>
+
+  <main class="grid" id="gallery"></main>
+
+  <footer>
+    All work posted here belongs to its respective creator. Any use outside Aletheia Archive requires direct permission and credit.
+  </footer>
+
+  <script>
+    async function loadGallery() {
+      const res = await fetch('posts.json');
+      const data = await res.json();
+      const entries = (data.entries || []).slice().reverse();
+
+      const gallery = document.getElementById('gallery');
+      const filterBar = document.getElementById('filters');
+      const authors = [...new Set(entries.map(e => e.author))];
+
+      authors.forEach(author => {
+        const btn = document.createElement('button');
+        btn.className = 'filter';
+        btn.dataset.author = author;
+        btn.textContent = author;
+        filterBar.appendChild(btn);
+      });
+
+      function render(selectedAuthor) {
+        gallery.innerHTML = '';
+        entries
+          .filter(item => selectedAuthor === 'all' || item.author === selectedAuthor)
+          .forEach(item => {
+            const card = document.createElement('article');
+            card.className = 'card';
+            card.innerHTML = `
+              <img src="${item.image}" alt="${item.title}" loading="lazy">
+              <div class="card-header">
+                <span class="tag">${item.author}</span>
+                <span class="date">${item.date || ''}</span>
+              </div>
+              <h2>${item.title}</h2>
+              ${item.caption ? `<p>${item.caption}</p>` : ''}
+            `;
+            gallery.appendChild(card);
+          });
+      }
+
+      filterBar.addEventListener('click', e => {
+        if (!e.target.classList.contains('filter')) return;
+        document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+        e.target.classList.add('active');
+        render(e.target.dataset.author);
+      });
+
+      render('all');
+    }
+
+    loadGallery();
+  </script>
+
 </body>
 </html>
